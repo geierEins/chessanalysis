@@ -3,8 +3,8 @@
   "initialized": true,
   "complete": true,
   "etags": {
-    "https://api.chess.com/pub/player/geieruno/games/2026/11": "W/\"629470f6e9b1778a0f9bef816526f31a\"",
-    "https://api.chess.com/pub/player/geieruno/games/2026/10": "W/\"16889443ca13db80703875ea9be1fa42\""
+    "https://api.chess.com/pub/player/geieruno/games/2026/11": "W/\"1207fe16f0371bc720ab9aed2d04a457\"",
+    "https://api.chess.com/pub/player/geieruno/games/2026/12": "W/\"6b2fef0954b0db4f7037731303364983\""
   },
   "skipped": []
 }

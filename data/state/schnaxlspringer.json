@@ -3,8 +3,8 @@
   "initialized": true,
   "complete": true,
   "etags": {
-    "https://api.chess.com/pub/player/schnaxlspringer/games/2026/11": "W/\"729eef4dc228e4deac43064af05197e4\"",
-    "https://api.chess.com/pub/player/schnaxlspringer/games/2026/10": "W/\"f371e977406567049b47d061eb2c361a\""
+    "https://api.chess.com/pub/player/schnaxlspringer/games/2026/11": "W/\"ee54978a420ec23033c568b90cead3b5\"",
+    "https://api.chess.com/pub/player/schnaxlspringer/games/2026/12": "W/\"6b2fef0954b0db4f7037731303364983\""
   },
   "skipped": [
     "https://www.chess.com/game/live/167743586332",
