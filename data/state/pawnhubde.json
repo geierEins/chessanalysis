@@ -3,8 +3,8 @@
   "initialized": true,
   "complete": true,
   "etags": {
-    "https://api.chess.com/pub/player/pawnhubde/games/2026/12": "W/\"2919b48018e0e766214147cc77db3b5c\"",
-    "https://api.chess.com/pub/player/pawnhubde/games/2027/01": "W/\"97b638a9bdbfc16e0ad236a677dcc046\""
+    "https://api.chess.com/pub/player/pawnhubde/games/2027/01": "W/\"97b638a9bdbfc16e0ad236a677dcc046\"",
+    "https://api.chess.com/pub/player/pawnhubde/games/2026/12": "W/\"2919b48018e0e766214147cc77db3b5c\""
   },
   "skipped": [
     "https://www.chess.com/game/live/185941785972"
